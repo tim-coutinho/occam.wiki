@@ -4,3 +4,5 @@ Welcome to the OCCAM-Capstone wiki!
 
 Coding guidelines: Follow PEP8 guidelines for Python code
 https://www.python.org/dev/peps/pep-0008/
+
+[Useful additions to PEP8](https://github.com/tim-coutinho/occam/wiki/Useful-additions-to-PEP8)
