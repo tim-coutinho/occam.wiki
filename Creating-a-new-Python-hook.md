@@ -22,3 +22,5 @@ PyMethodDef(className, functionName)
 3. Throw some documentation in there, would you.
 
 Disclaimer: I barely know what the hell I'm talking about.
+
+More info: https://medium.com/practo-engineering/execute-python-code-at-the-speed-of-c-extending-python-93e081b53f04
